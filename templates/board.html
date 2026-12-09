@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Familiada · Live board</title>
+  <link rel="icon" href="/static/boat.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/board.js" defer></script>
+</head>
+<body class="board-page">
+  <div class="board-shell">
+    <header class="topbar">
+      <a class="brand board-brand" href="/board" aria-label="Familiada live board"><span class="brand-mark">F<span>.</span></span><span>FAMILIADA<span class="brand-sub">POLAND EDITION</span></span></a>
+      <div class="event-label">SURGE TWENTE</div>
+      <span class="live-tag" id="round-label">READY TO PLAY</span>
+    </header>
+    <div class="connection-alert" id="connection" role="status" hidden>Reconnecting to the game…</div>
+    <main class="board-arena">
+      <aside class="score-rail" aria-label="Scoreboard">
+        <div class="rail-heading">THE CREWS <span>01 / 02</span></div>
+        <section class="team-card" id="team-0"><div class="team-cap"><span>PORT SIDE</span><span class="turn-marker">●</span></div><h2 id="team-name-0">Team Port</h2><div class="score" id="score-0">0</div><div class="team-status" id="team-status-0">Standing by</div></section>
+        <section class="team-card" id="team-1"><div class="team-cap"><span>STARBOARD SIDE</span><span class="turn-marker">●</span></div><h2 id="team-name-1">Team Starboard</h2><div class="score" id="score-1">0</div><div class="team-status" id="team-status-1">Standing by</div></section>
+        <section class="pot-card"><div class="eyebrow">ROUND BANK</div><div class="pot-line"><strong id="pot">0</strong><span class="multiplier" id="multiplier">×1</span></div><div class="pot-caption" id="pot-caption">Points waiting to be won</div></section>
+        <div class="rail-footer"><span class="surge-waves" aria-hidden="true"></span><span class="surge-signature"><strong>SURGE</strong><span>METHANOL FOILING TEAM</span></span></div>
+      </aside>
+      <section class="play-area" aria-label="Game board">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow">SURGE TWENTE PRESENTS</div>
+          <h1>POLSKA GÓRĄ<br><em>POLAND MOUNTAIN.</em></h1>
+          <div class="poland-gallery" aria-label="Polish team spirit">
+            <img src="/static/pudzian-victory.jpg" alt="Mariusz Pudzianowski celebrating with his arms raised">
+            <img src="/static/polish-cutlet.jpeg" alt="A Poland-shaped cutlet with the caption Najbardziej polski kotlet">
+            <img src="/static/polska-gora.jpg" alt="Mariusz Pudzianowski in front of a Polska górą banner">
+          </div>
+          <p id="welcome-copy">Two crews. Five rounds. Find the most popular answers.</p>
+          <div class="hero-art"><img class="hero-royalistiq" src="/static/royalistiq.png" alt="Royalistiq racing artwork on a hydrofoil hull"></div>
+          <div class="welcome-rules"><span>01 <b>FACE OFF</b></span><span>02 <b>FIND THE ANSWERS</b></span><span>03 <b>STEAL THE ROUND</b></span></div>
+          <div class="demo-notice" id="demo-notice" hidden>DEMO POINTS · Illustrative scores, not survey results</div>
+        </div>
+        <div class="question-zone" id="question-zone" hidden>
+          <div class="question-meta"><span class="eyebrow" id="question-label">THE QUESTION</span><span id="answer-count"></span></div>
+          <h1 id="question"></h1>
+          <div class="answers" id="answers" aria-label="Answer board"></div>
+        </div>
+        <div class="round-status" id="round-status" aria-live="polite">
+          <div class="strikes" id="strikes" aria-label="0 strikes"><span>×</span><span>×</span><span>×</span></div>
+          <div class="status-message" id="message">Welcome aboard!</div>
+        </div>
+      </section>
+    </main>
+    <footer class="board-footer"><span>POLISH ROOTS. INTERNATIONAL CREW.</span><span id="demo-footer"></span><span>FIVE ROUNDS · ONE WINNING CREW</span></footer>
+  </div>
+</body>
+</html>
