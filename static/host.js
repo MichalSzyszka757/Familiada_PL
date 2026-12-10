@@ -44,7 +44,7 @@ function render(next) {
   }));
   $("team-form").hidden = phase !== "ready" || state.round_number !== 1;
   if (!namesDirty) state.teams.forEach((name, i) => { $(`name-${i}`).value = name; });
-  $("host-round-label").textContent = state.is_tiebreak ? "TIEBREAK · NO SCORE CHANGE" : `ROUND 0${state.round_number} / 05${state.demo ? " · DEMO POINTS" : ""}`;
+  $("host-round-label").textContent = state.is_tiebreak ? "TIEBREAK · NO SCORE CHANGE" : `ROUND 0${state.round_number} / 05`;
   $("host-question").textContent = h.question;
   $("host-pot").textContent = state.pot;
   const multiplier = state.is_tiebreak ? 1 : state.round_number === 5 ? 2 : 1;

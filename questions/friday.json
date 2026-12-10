@@ -6,55 +6,151 @@
       "question": "Name a Polish food you’d serve to someone visiting Poland for the first time.",
       "multiplier": 1,
       "answers": [
-        {"text": "Pierogi", "points": 35, "note": "Polish dumplings — accept ‘dumplings’. Savoury or sweet fillings."},
-        {"text": "Żurek", "points": 24, "note": "Sour rye soup, often served with egg and sausage. Accept ‘sour soup’."},
-        {"text": "Bigos", "points": 18, "note": "A hearty cabbage and meat stew. Accept ‘hunter’s stew’."},
-        {"text": "Schabowy", "points": 13, "note": "Breaded pork cutlet, similar to schnitzel."},
-        {"text": "Gołąbki", "points": 10, "note": "Cabbage leaves stuffed with rice and meat. Accept ‘cabbage rolls’."}
+        {
+          "text": "Pierogi",
+          "points": 35,
+          "note": "Polish dumplings — accept ‘dumplings’. Savoury or sweet fillings."
+        },
+        {
+          "text": "Żurek",
+          "points": 24,
+          "note": "Sour rye soup, often served with egg and sausage. Accept ‘sour soup’."
+        },
+        {
+          "text": "Bigos",
+          "points": 18,
+          "note": "A hearty cabbage and meat stew. Accept ‘hunter’s stew’."
+        },
+        {
+          "text": "Schabowy",
+          "points": 13,
+          "note": "Breaded pork cutlet, similar to schnitzel."
+        },
+        {
+          "text": "Gołąbki",
+          "points": 10,
+          "note": "Cabbage leaves stuffed with rice and meat. Accept ‘cabbage rolls’."
+        }
       ]
     },
     {
       "question": "Name something you might find in a Polish grandma’s fridge.",
       "multiplier": 1,
       "answers": [
-        {"text": "Pickles", "points": 31, "note": "Accept pickled cucumbers or ogórki."},
-        {"text": "Butter", "points": 25},
-        {"text": "Twaróg", "points": 19, "note": "Fresh white curd cheese. Accept ‘white cheese’ or ‘farmer’s cheese’."},
-        {"text": "Sausage", "points": 15, "note": "Accept kiełbasa."},
-        {"text": "Leftovers from lunch", "points": 10, "note": "Accept yesterday’s dinner or a pot of homemade food."}
+        {
+          "text": "Pickles",
+          "points": 31,
+          "note": "Accept pickled cucumbers or ogórki."
+        },
+        {
+          "text": "Jam",
+          "points": 25
+        },
+        {
+          "text": "Twaróg",
+          "points": 19,
+          "note": "Fresh white curd cheese. Accept ‘white cheese’ or ‘farmer’s cheese’."
+        },
+        {
+          "text": "Sausage",
+          "points": 15,
+          "note": "Accept kiełbasa."
+        },
+        {
+          "text": "Szarlotka",
+          "points": 10,
+          "note": "Polish apple cake. Accept apple cake or apple pie."
+        }
       ]
     },
     {
       "question": "Name something you’d expect to see or do on Christmas Eve in Poland.",
       "multiplier": 1,
       "answers": [
-        {"text": "Beetroot soup", "points": 30, "note": "Barszcz — often with small mushroom dumplings."},
-        {"text": "Pierogi", "points": 26, "note": "Accept dumplings; cabbage and mushroom are common fillings."},
-        {"text": "Sharing opłatek", "points": 20, "note": "Sharing a thin Christmas wafer while exchanging good wishes."},
-        {"text": "Presents", "points": 14},
-        {"text": "Carp", "points": 10, "note": "A traditional Christmas Eve fish dish. Accept ‘fish’."}
+        {
+          "text": "Beetroot soup",
+          "points": 30,
+          "note": "Barszcz — often with small mushroom dumplings."
+        },
+        {
+          "text": "Pierogi",
+          "points": 26,
+          "note": "Accept dumplings; cabbage and mushroom are common fillings."
+        },
+        {
+          "text": "Sharing opłatek",
+          "points": 20,
+          "note": "Sharing a thin Christmas wafer while exchanging good wishes."
+        },
+        {
+          "text": "Presents",
+          "points": 14
+        },
+        {
+          "text": "Carp",
+          "points": 10,
+          "note": "A traditional Christmas Eve fish dish. Accept ‘fish’."
+        }
       ]
     },
     {
       "question": "Name something a Polish person living in the Netherlands might bring back from a trip to Poland.",
       "multiplier": 1,
       "answers": [
-        {"text": "Sweets", "points": 32},
-        {"text": "Sausage", "points": 25, "note": "Accept kiełbasa or kabanosy."},
-        {"text": "Bread", "points": 19},
-        {"text": "Pickles", "points": 14},
-        {"text": "Home-cooked food", "points": 10, "note": "Accept food from family, homemade meals or packed leftovers."}
+        {
+          "text": "Krówki",
+          "points": 32,
+          "note": "Polish milk fudge candies. Accept fudge or milk toffees."
+        },
+        {
+          "text": "Sausage",
+          "points": 25,
+          "note": "Accept kiełbasa or kabanosy."
+        },
+        {
+          "text": "Bread",
+          "points": 19
+        },
+        {
+          "text": "Pickles",
+          "points": 14
+        },
+        {
+          "text": "Polish flag",
+          "points": 10,
+          "note": "The white-and-red national flag of Poland."
+        }
       ]
     },
     {
       "question": "If Surge Twente took its hydrofoil to a race in Poland, what Polish snack should we pack for the crew?",
       "multiplier": 2,
       "answers": [
-        {"text": "Kabanosy", "points": 34, "note": "Thin, dry sausages — easy to pack. Accept ‘sausage sticks’."},
-        {"text": "Prince Polo", "points": 25, "note": "A chocolate-covered wafer bar. Accept ‘chocolate wafers’."},
-        {"text": "Ptasie Mleczko", "points": 18, "note": "Chocolate-covered fluffy marshmallow-like sweets. Accept a description."},
-        {"text": "Krówki", "points": 13, "note": "Milk fudge candies. Accept ‘fudge’."},
-        {"text": "Pączki", "points": 10, "note": "Filled Polish doughnuts. Accept ‘doughnuts’."}
+        {
+          "text": "Hot Dog z Żabki",
+          "points": 34,
+          "note": "A hot dog from the Polish convenience store Żabka. Accept Żabka hot dog or convenience-store hot dog."
+        },
+        {
+          "text": "Prince Polo",
+          "points": 25,
+          "note": "A chocolate-covered wafer bar. Accept ‘chocolate wafers’."
+        },
+        {
+          "text": "Ptasie Mleczko",
+          "points": 18,
+          "note": "Chocolate-covered fluffy marshmallow-like sweets. Accept a description."
+        },
+        {
+          "text": "Pryncypałki",
+          "points": 13,
+          "note": "Chocolate-covered wafer sticks. Accept a description of the wafers."
+        },
+        {
+          "text": "Pączki",
+          "points": 10,
+          "note": "Filled Polish doughnuts. Accept ‘doughnuts’."
+        }
       ]
     }
   ],
@@ -62,11 +158,31 @@
     "question": "Name a Polish city other than Warsaw that you’d recommend visiting.",
     "multiplier": 1,
     "answers": [
-      {"text": "Kraków", "points": 40, "note": "Accept Krakow or Cracow."},
-      {"text": "Gdańsk", "points": 25, "note": "Accept Gdansk; a city on the Baltic coast."},
-      {"text": "Wrocław", "points": 18, "note": "Accept Wroclaw; no pronunciation test!"},
-      {"text": "Poznań", "points": 10, "note": "Accept Poznan."},
-      {"text": "Toruń", "points": 7, "note": "Accept Torun; known for gingerbread and Copernicus."}
+      {
+        "text": "Kraków",
+        "points": 40,
+        "note": "Accept Krakow or Cracow."
+      },
+      {
+        "text": "Gdańsk",
+        "points": 25,
+        "note": "Accept Gdansk; a city on the Baltic coast."
+      },
+      {
+        "text": "Wrocław",
+        "points": 18,
+        "note": "Accept Wroclaw; no pronunciation test!"
+      },
+      {
+        "text": "Poznań",
+        "points": 10,
+        "note": "Accept Poznan."
+      },
+      {
+        "text": "Toruń",
+        "points": 7,
+        "note": "Accept Torun; known for gingerbread and Copernicus."
+      }
     ]
   }
 }
