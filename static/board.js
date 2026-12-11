@@ -62,11 +62,11 @@ function render(state) {
   document.body.dataset.phase = state.phase;
   const eventLabel = document.querySelector(".event-label");
   if (eventLabel) eventLabel.textContent = "SURGE TWENTE";
-  $("round-label").textContent = state.is_tiebreak ? "TIEBREAK" : `ROUND ${String(state.round_number).padStart(2, "0")} / 05`;
+  $("round-label").textContent = state.is_tiebreak ? "TIEBREAK" : `ROUND ${String(state.round_number).padStart(2, "0")} / ${String(state.round_count).padStart(2, "0")}`;
   $("welcome").hidden = !ready;
   $("question-zone").hidden = ready;
   $("welcome-copy").textContent = state.round_number === 1
-    ? "Two crews. Five rounds. Find the most popular answers."
+    ? "Two crews. Find the most popular answers."
     : `Take a breath, crews. Round ${state.round_number} is coming up.`;
   $("demo-notice").hidden = !state.demo;
   $("demo-footer").textContent = state.demo ? "DEMO POINTS · NO SURVEY CONDUCTED" : "";

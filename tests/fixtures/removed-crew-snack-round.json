@@ -1,0 +1,31 @@
+{
+  "question": "If Surge Twente took its hydrofoil to a race in Poland, what Polish snack should we pack for the crew?",
+  "multiplier": 2,
+  "answers": [
+    {
+      "text": "Hot Dog z Żabki",
+      "points": 34,
+      "note": "A hot dog from the Polish convenience store Żabka. Accept Żabka hot dog or convenience-store hot dog."
+    },
+    {
+      "text": "Prince Polo",
+      "points": 25,
+      "note": "A chocolate-covered wafer bar. Accept ‘chocolate wafers’."
+    },
+    {
+      "text": "Ptasie Mleczko",
+      "points": 18,
+      "note": "Chocolate-covered fluffy marshmallow-like sweets. Accept a description."
+    },
+    {
+      "text": "Pryncypałki",
+      "points": 13,
+      "note": "Chocolate-covered wafer sticks. Accept a description of the wafers."
+    },
+    {
+      "text": "Pączki",
+      "points": 10,
+      "note": "Filled Polish doughnuts. Accept ‘doughnuts’."
+    }
+  ]
+}

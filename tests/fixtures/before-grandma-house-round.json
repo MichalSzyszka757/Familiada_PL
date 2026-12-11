@@ -1,0 +1,30 @@
+{
+  "question": "Name something you might find in a Polish grandma’s fridge.",
+  "multiplier": 1,
+  "answers": [
+    {
+      "text": "Pickles",
+      "points": 31,
+      "note": "Accept pickled cucumbers or ogórki."
+    },
+    {
+      "text": "Jam",
+      "points": 25
+    },
+    {
+      "text": "Twaróg",
+      "points": 19,
+      "note": "Fresh white curd cheese. Accept ‘white cheese’ or ‘farmer’s cheese’."
+    },
+    {
+      "text": "Sausage",
+      "points": 15,
+      "note": "Accept kiełbasa."
+    },
+    {
+      "text": "Szarlotka",
+      "points": 10,
+      "note": "Polish apple cake. Accept apple cake or apple pie."
+    }
+  ]
+}

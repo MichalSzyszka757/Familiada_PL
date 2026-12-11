@@ -1,0 +1,30 @@
+{
+  "question": "Name something you’d expect to see or do on Christmas Eve in Poland.",
+  "multiplier": 1,
+  "answers": [
+    {
+      "text": "Beetroot soup",
+      "points": 30,
+      "note": "Barszcz — often with small mushroom dumplings."
+    },
+    {
+      "text": "Pierogi",
+      "points": 26,
+      "note": "Accept dumplings; cabbage and mushroom are common fillings."
+    },
+    {
+      "text": "Sharing opłatek",
+      "points": 20,
+      "note": "Sharing a thin Christmas wafer while exchanging good wishes."
+    },
+    {
+      "text": "Presents",
+      "points": 14
+    },
+    {
+      "text": "Carp",
+      "points": 10,
+      "note": "A traditional Christmas Eve fish dish. Accept ‘fish’."
+    }
+  ]
+}

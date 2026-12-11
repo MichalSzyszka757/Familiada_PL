@@ -291,11 +291,24 @@ def test_stale_actions_cannot_double_strike(game):
     assert game.state["strikes"] == 1
 
 
-def test_changed_questions_cannot_overwrite_saved_game(game, small_questions):
+def test_changed_points_cannot_overwrite_saved_game(game, small_questions):
     begin(game)
-    small_questions["rounds"][0]["question"] = "Changed question?"
+    small_questions["rounds"][0]["answers"][0]["points"] += 1
     with pytest.raises(GameError, match="questions have changed"):
         Game(small_questions, game.state_path)
+
+
+def test_text_edits_resume_without_changing_scores_or_undo(game, small_questions):
+    clear_round(game)
+    before = copy.deepcopy(game.state)
+    history = copy.deepcopy(game.history)
+    small_questions["rounds"][0]["question"] = "An edited question?"
+    small_questions["rounds"][0]["answers"][0]["text"] = "An edited answer"
+    resumed = Game(small_questions, game.state_path)
+    assert resumed.state == before
+    assert resumed.history == history
+    resumed.act("undo")
+    assert resumed.state["scores"] == [0, 0]
 
 
 @pytest.mark.parametrize("content", ["not JSON", "[]", '{"schema_version": 99}'])
@@ -340,4 +353,4 @@ def test_json_syntax_error_and_unicode(tmp_path, questions):
     with pytest.raises(GameError, match="line 1, column"):
         load_questions(path)
     path.write_text(json.dumps(questions, ensure_ascii=False), encoding="utf-8-sig")
-    assert load_questions(path)["rounds"][0]["answers"][1]["text"] == "Żurek"
+    assert load_questions(path)["rounds"][0]["answers"][1]["text"] == "Gołąbki"

@@ -17,7 +17,7 @@ def create_app(questions_path=None, state_path=None, *, game=None):
     # Reload changed templates so new CSS cannot be paired with cached old HTML.
     app.config["TEMPLATES_AUTO_RELOAD"] = True
     app.json.ensure_ascii = False
-    game = game or Game(load_questions(questions_path or ROOT / "questions/friday.json"),
+    game = game or Game(load_questions(questions_path or ROOT / "questions/main_questions.json"),
                         state_path if state_path is not None else ROOT / "data/game-state.json")
     app.config["GAME"] = game
     # This token prevents arbitrary web pages from posting game actions to localhost.
@@ -78,7 +78,7 @@ def create_app(questions_path=None, state_path=None, *, game=None):
 
 def main():
     parser = argparse.ArgumentParser(description="Familiada: Poland Edition — offline host panel and board")
-    parser.add_argument("--questions", type=Path, default=ROOT / "questions/friday.json")
+    parser.add_argument("--questions", type=Path, default=ROOT / "questions/main_questions.json")
     parser.add_argument("--state", type=Path, default=ROOT / "data/game-state.json",
                         help="Local save file; use a different file for a separate game")
     parser.add_argument("--port", type=int, default=5000)

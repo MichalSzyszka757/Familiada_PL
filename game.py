@@ -6,6 +6,7 @@ import copy
 import hashlib
 import json
 import os
+import shutil
 import threading
 from pathlib import Path
 
@@ -34,8 +35,8 @@ def validate_questions(data):
     if not isinstance(title, str) or not title.strip() or len(title) > 100:
         raise GameError("Questions: title must contain 1–100 characters")
     rounds = data.get("rounds")
-    if not isinstance(rounds, list) or len(rounds) != 5:
-        raise GameError("Questions: exactly five regular rounds are required")
+    if not isinstance(rounds, list) or not 1 <= len(rounds) <= 20:
+        raise GameError("Questions: provide 1–20 regular rounds")
 
     def validate_round(item, label, multiplier):
         if not isinstance(item, dict):
@@ -72,7 +73,7 @@ def validate_questions(data):
 
     return {
         "title": title.strip(), "demo": data.get("demo", False),
-        "rounds": [validate_round(r, f"Round {i + 1}", 2 if i == 4 else 1)
+        "rounds": [validate_round(r, f"Round {i + 1}", 2 if i == len(rounds) - 1 else 1)
                    for i, r in enumerate(rounds)],
         "tiebreak": (validate_round(data["tiebreak"], "Tiebreak", 1)
                      if data.get("tiebreak") is not None else None),
@@ -87,6 +88,17 @@ class Game:
         self.questions = validate_questions(questions)
         canonical = json.dumps(self.questions, ensure_ascii=False, sort_keys=True)
         self.fingerprint = hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+        layout = copy.deepcopy(self.questions)
+        for item in [*layout["rounds"], *([layout["tiebreak"]] if layout["tiebreak"] else [])]:
+            item["answers"] = [{"points": answer["points"]} for answer in item["answers"]]
+        self.layout_fingerprint = hashlib.sha256(json.dumps(
+            layout, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+        def scoring(item):
+            return {"multiplier": item["multiplier"], "points": [a["points"] for a in item["answers"]]}
+        score_layout = {"rounds": [scoring(item) for item in self.questions["rounds"]],
+                        "tiebreak": scoring(self.questions["tiebreak"]) if self.questions["tiebreak"] else None}
+        self.scoring_fingerprint = hashlib.sha256(json.dumps(
+            score_layout, sort_keys=True).encode("utf-8")).hexdigest()
         self.state_path = Path(state_path) if state_path is not None else None
         self.lock = threading.RLock()
         self.state = self._new_state()
@@ -194,22 +206,22 @@ class Game:
             self._require(phase == "steal" and s["steal_answer"] is None, "Undo the steal answer before marking the steal as failed")
             self._award(s["active_team"], "steal_fail")
         elif action == "next_round":
-            self._require(phase == "resolved" and not s["is_tiebreak"] and s["round_index"] < 4,
+            self._require(phase == "resolved" and not s["is_tiebreak"] and s["round_index"] < len(self.questions["rounds"]) - 1,
                           "Resolve the current round before moving to the next regular round")
             teams, scores, index = s["teams"], s["scores"], s["round_index"] + 1
             self.state = self._new_state()
             self.state.update(teams=teams, scores=scores, round_index=index)
         elif action == "start_tiebreak":
-            self._require(self._can_tiebreak(), "A tiebreak is available after five rounds when scores are tied")
+            self._require(self._can_tiebreak(), "A tiebreak is available after the final round when scores are tied")
             teams, scores = s["teams"], s["scores"]
             self.state = self._new_state()
-            self.state.update(teams=teams, scores=scores, round_index=4, is_tiebreak=True, phase="faceoff")
+            self.state.update(teams=teams, scores=scores, round_index=len(self.questions["rounds"]) - 1, is_tiebreak=True, phase="faceoff")
         elif action == "tiebreak_winner":
             self._require(s["is_tiebreak"] and phase == "faceoff" and bool(s["revealed"]), "Reveal at least one tiebreak answer before choosing the winner")
             winner = self._team(payload.get("team"))
             s.update(round_winner=winner, game_winner=winner, result="tiebreak", phase="resolved")
         elif action == "end_game":
-            self._require(phase == "resolved" and (s["round_index"] == 4 or s["is_tiebreak"]), "Complete the five rounds before ending the game")
+            self._require(phase == "resolved" and (s["round_index"] == len(self.questions["rounds"]) - 1 or s["is_tiebreak"]), "Complete all rounds before ending the game")
             if not s["is_tiebreak"]:
                 s["game_winner"] = None if s["scores"][0] == s["scores"][1] else int(s["scores"][1] > s["scores"][0])
             s["phase"] = "finished"
@@ -226,7 +238,7 @@ class Game:
 
     def _can_tiebreak(self):
         s = self.state
-        return (s["phase"] == "resolved" and s["round_index"] == 4 and
+        return (s["phase"] == "resolved" and s["round_index"] == len(self.questions["rounds"]) - 1 and
                 not s["is_tiebreak"] and s["scores"][0] == s["scores"][1] and
                 self.questions["tiebreak"] is not None)
 
@@ -266,7 +278,7 @@ class Game:
         return {
             "title": self.questions["title"], "demo": self.questions["demo"],
             "revision": self.revision, "phase": s["phase"],
-            "round_number": s["round_index"] + 1, "round_count": 5,
+            "round_number": s["round_index"] + 1, "round_count": len(self.questions["rounds"]),
             "is_tiebreak": s["is_tiebreak"], "question": r["question"] if r else None,
             "answers": answers, "teams": s["teams"][:], "scores": s["scores"][:],
             "active_team": s["active_team"], "strikes": s["strikes"],
@@ -294,6 +306,7 @@ class Game:
         if self.state_path is None:
             return
         data = {"schema_version": self.SCHEMA_VERSION, "questions_fingerprint": self.fingerprint,
+                "questions_scoring_fingerprint": self.scoring_fingerprint,
                 "state": self.state, "history": self.history, "revision": self.revision}
         temporary = self.state_path.with_name(self.state_path.name + ".tmp")
         try:
@@ -312,7 +325,7 @@ class Game:
             raise ValueError("invalid state fields")
         if s["phase"] not in ("ready", "faceoff", "play", "steal", "resolved", "finished"):
             raise ValueError("invalid phase")
-        if type(s["round_index"]) is not int or not 0 <= s["round_index"] < 5:
+        if type(s["round_index"]) is not int or not 0 <= s["round_index"] < len(self.questions["rounds"]):
             raise ValueError("invalid round index")
         if type(s["is_tiebreak"]) is not bool or (s["is_tiebreak"] and not self.questions["tiebreak"]):
             raise ValueError("invalid tiebreak")
@@ -340,7 +353,7 @@ class Game:
             raise ValueError("missing active team")
         if s["phase"] == "steal" and s["strikes"] != 3:
             raise ValueError("invalid steal phase")
-        if s["phase"] in ("resolved", "finished") and s["round_winner"] is None:
+        if s["phase"] == "resolved" and s["round_winner"] is None:
             raise ValueError("missing round winner")
 
     def _load(self):
@@ -349,8 +362,83 @@ class Game:
                 saved = json.load(handle)
             if not isinstance(saved, dict) or saved.get("schema_version") != self.SCHEMA_VERSION:
                 raise ValueError("unsupported state format")
+            migrated = False
             if saved.get("questions_fingerprint") != self.fingerprint:
-                raise ValueError("questions have changed; restore the original questions or use --state with a new filename")
+                # Only explicitly registered, exact deck versions can migrate.
+                migration_path = Path(__file__).parent / "migrations/save-migrations.json"
+                migrations = json.loads(migration_path.read_text(encoding="utf-8")) if migration_path.exists() else []
+                if saved.get("questions_scoring_fingerprint") == self.scoring_fingerprint:
+                    # Text edits keep the existing answer slots and their scoring intact.
+                    migrations.append({"from": saved["questions_fingerprint"],
+                                       "to": self.fingerprint, "insert_at": []})
+                for migration in migrations:
+                    if (migration["from"] == saved.get("questions_fingerprint") and
+                            (migration["to"] == self.fingerprint or
+                             migration.get("to_layout") == self.layout_fingerprint or
+                             migration.get("to_scoring") == self.scoring_fingerprint)):
+                        insertions = migration["insert_at"]
+                        if isinstance(insertions, int):
+                            insertions = [insertions]
+                        removals = migration.get("remove_at", [])
+                        remaining_round_count = len(self.questions["rounds"]) - len(insertions) + len(removals)
+                        for insertion in insertions:
+                            remaining_round_count += 1
+                            for state in [saved["state"], *saved["history"]]:
+                                if state["round_index"] >= insertion:
+                                    state["round_index"] += 1
+                        for removal in removals:
+                            remaining_round_count -= 1
+                            # Do not replay actions from the deleted question on its successor.
+                            saved["history"] = [state for state in saved["history"]
+                                                if state["round_index"] != removal or state["is_tiebreak"]]
+                            if saved["state"]["round_index"] == removal:
+                                previous = saved["state"]
+                                if previous["is_tiebreak"]:
+                                    previous["round_index"] = min(removal, remaining_round_count - 1)
+                                else:
+                                    saved["state"] = self._new_state()
+                                    saved["state"].update(teams=previous["teams"], scores=previous["scores"],
+                                                          round_index=min(removal, remaining_round_count - 1))
+                                    if removal >= remaining_round_count:
+                                        scores = previous["scores"]
+                                        saved["state"].update(phase="finished", game_winner=(
+                                            None if scores[0] == scores[1] else int(scores[1] > scores[0])))
+                            for state in [saved["state"], *saved["history"]]:
+                                if state["round_index"] > removal:
+                                    state["round_index"] -= 1
+                                elif state["is_tiebreak"] and state["round_index"] == removal:
+                                    state["round_index"] = min(removal, remaining_round_count - 1)
+                        for first, second in migration.get("swap_rounds", []):
+                            for state in [saved["state"], *saved["history"]]:
+                                if not state["is_tiebreak"]:
+                                    if state["round_index"] == first:
+                                        state["round_index"] = second
+                                    elif state["round_index"] == second:
+                                        state["round_index"] = first
+                        for source, target in migration.get("move_rounds", []):
+                            for state in [saved["state"], *saved["history"]]:
+                                if not state["is_tiebreak"]:
+                                    index = state["round_index"]
+                                    if index == source:
+                                        state["round_index"] = target
+                                    elif target <= index < source:
+                                        state["round_index"] += 1
+                                    elif source < index <= target:
+                                        state["round_index"] -= 1
+                        if migration.get("reset_tiebreak"):
+                            saved["history"] = [state for state in saved["history"] if not state["is_tiebreak"]]
+                            if saved["state"]["is_tiebreak"]:
+                                previous = saved["state"]
+                                saved["state"] = self._new_state()
+                                saved["state"].update(teams=previous["teams"], scores=previous["scores"],
+                                                      round_index=len(self.questions["rounds"]) - 1,
+                                                      is_tiebreak=True, phase="faceoff")
+                        saved["questions_fingerprint"] = self.fingerprint
+                        saved["revision"] += 1
+                        migrated = True
+                        break
+                if not migrated:
+                    raise ValueError("questions have changed; restore the original questions or use --state with a new filename")
             if type(saved.get("revision")) is not int or saved["revision"] < 0:
                 raise ValueError("invalid revision")
             history = saved.get("history")
@@ -360,5 +448,12 @@ class Game:
             for state in history:
                 self._validate_saved_state(state)
             self.state, self.history, self.revision = saved["state"], history, saved["revision"]
+            if migrated:
+                shutil.copy2(self.state_path, self.state_path.with_name(
+                    self.state_path.name + ".before-question-update.bak"))
+                backup = self.state_path.with_name(self.state_path.name + ".before-sports-round.bak")
+                if not backup.exists():
+                    shutil.copy2(self.state_path, backup)
+                self._save()
         except (OSError, UnicodeError, ValueError, KeyError, TypeError) as exc:
             raise GameError(f"Cannot resume saved game ({self.state_path}): {exc}. Keep a backup and use a new --state file to start fresh.") from exc

@@ -1,0 +1,31 @@
+{
+  "question": "Name a Polish food you’d serve to someone visiting Poland for the first time.",
+  "multiplier": 1,
+  "answers": [
+    {
+      "text": "Pierogi",
+      "points": 35,
+      "note": "Polish dumplings — accept ‘dumplings’. Savoury or sweet fillings."
+    },
+    {
+      "text": "Żurek",
+      "points": 24,
+      "note": "Sour rye soup, often served with egg and sausage. Accept ‘sour soup’."
+    },
+    {
+      "text": "Bigos",
+      "points": 18,
+      "note": "A hearty cabbage and meat stew. Accept ‘hunter’s stew’."
+    },
+    {
+      "text": "Schabowy",
+      "points": 13,
+      "note": "Breaded pork cutlet, similar to schnitzel."
+    },
+    {
+      "text": "Gołąbki",
+      "points": 10,
+      "note": "Cabbage leaves stuffed with rice and meat. Accept ‘cabbage rolls’."
+    }
+  ]
+}

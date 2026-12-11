@@ -29,6 +29,8 @@ def main():
     errors = []
     with tempfile.TemporaryDirectory(prefix="rehearsal-", dir=artifacts) as temporary:
         app = create_app(state_path=Path(temporary) / "state.json")
+        round_count = len(app.config["GAME"].questions["rounds"])
+        opening_answers = app.config["GAME"].questions["rounds"][0]["answers"]
         server = make_server("127.0.0.1", 0, app, threaded=True, request_handler=QuietHandler)
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
@@ -43,30 +45,30 @@ def main():
                 host.goto(base + "/host")
                 board.goto(base + "/board")
                 expect(host.locator("#save-status")).to_contain_text("saved")
-                expect(board.locator("#demo-notice")).to_be_visible()
+                expect(board.locator("#welcome")).to_be_visible()
                 board.screenshot(path=str(artifacts / "board-welcome.png"))
                 host.screenshot(path=str(artifacts / "host-ready.png"), full_page=True)
                 host.get_by_role("button", name="Start round 1").click()
                 expect(board.locator("#question")).to_contain_text("Polish food")
                 expect(board.locator(".answer-row.revealed")).to_have_count(0)
-                assert "Pierogi" not in board.locator("body").inner_text()
-                host.get_by_role("button", name="Reveal: Pierogi, 35 points", exact=True).click()
+                assert opening_answers[0]["text"] not in board.locator("body").inner_text()
+                host.get_by_role("button", name=f"Reveal: {opening_answers[0]['text']}, {opening_answers[0]['points']} points", exact=True).click()
                 host.get_by_role("button", name="Team Port starts", exact=True).click()
-                host.get_by_role("button", name="Reveal: Żurek, 24 points", exact=True).click()
+                host.get_by_role("button", name=f"Reveal: {opening_answers[1]['text']}, {opening_answers[1]['points']} points", exact=True).click()
                 expect(board.locator("#pot")).to_have_text("59")
                 for _ in range(3):
                     host.get_by_role("button", name="Strike", exact=False).click()
                 expect(board.locator("#message")).to_contain_text("Steal attempt")
                 expect(board.locator(".strikes .hit")).to_have_count(3)
                 board.screenshot(path=str(artifacts / "board-steal.png"))
-                host.get_by_role("button", name="Reveal: Bigos, 18 points", exact=True).click()
+                host.get_by_role("button", name=f"Reveal: {opening_answers[2]['text']}, {opening_answers[2]['points']} points", exact=True).click()
                 host.get_by_role("button", name="Steal successful", exact=True).click()
                 expect(board.locator("#score-1")).to_have_text("77")
                 expect(board.locator("#score-0")).to_have_text("0")
                 host.get_by_role("button", name="Undo last action", exact=False).click()
                 expect(board.locator("#score-1")).to_have_text("0")
                 host.get_by_role("button", name="Steal successful", exact=True).click()
-                host.get_by_role("button", name="Reveal: Schabowy, 13 points", exact=True).click()
+                host.get_by_role("button", name=f"Reveal: {opening_answers[3]['text']}, {opening_answers[3]['points']} points", exact=True).click()
                 expect(board.locator("#score-1")).to_have_text("77")
                 expect(board.locator("#pot")).to_have_text("77")
                 host.reload()
@@ -78,7 +80,7 @@ def main():
                 public = context.request.get(base + "/api/board").json()
                 assert public["question"] is None and public["answers"] == []
 
-                for number in range(2, 6):
+                for number in range(2, round_count + 1):
                     host.get_by_role("button", name=f"Start round {number}").click()
                     host.get_by_role("button", name="Team Port starts", exact=True).click()
                     for index in range(5):
@@ -89,20 +91,20 @@ def main():
                     status = board.locator("#round-status").bounding_box()
                     assert box["y"] + box["height"] <= status["y"] + 1
                     assert board.evaluate("document.documentElement.scrollHeight <= innerHeight")
-                    if number == 5:
+                    if number == round_count:
                         expect(board.locator("#multiplier")).to_have_text("×2")
                         board.screenshot(path=str(artifacts / "board-final-round.png"))
                         host.screenshot(path=str(artifacts / "host-final-round.png"), full_page=True)
                     host.get_by_role("button", name="Confirm team win", exact=True).click()
-                    if number < 5:
+                    if number < round_count:
                         host.get_by_role("button", name="Next round", exact=False).click()
                 host.get_by_role("button", name="End game", exact=False).click()
                 expect(board.locator("#message")).to_have_text("Team Port wins!")
-                expect(board.locator("#score-0")).to_have_text("500")
+                expect(board.locator("#score-0")).to_have_text(str(round_count * 100))
                 expect(board.locator("#score-1")).to_have_text("77")
                 assert not errors, errors
                 print(json.dumps({"browser": "Microsoft Edge", "viewport": "1280x720",
-                                  "rounds": 5, "scores": [500, 77], "javascript_errors": errors,
+                                  "rounds": round_count, "scores": [round_count * 100, 77], "javascript_errors": errors,
                                   "screenshots": str(artifacts)}, ensure_ascii=False))
                 browser.close()
         finally:

@@ -104,7 +104,7 @@ button:not(:disabled):hover,.button:hover{filter:brightness(1.13)}
 .host-score span{font-size:16px;font-weight:650;overflow-wrap:anywhere}
 .host-score strong{font-size:31px;line-height:1;font-variant-numeric:tabular-nums}
 .host-score.active{border-left:3px solid var(--accent);background:linear-gradient(110deg,#294735,#0b2f29)}
-.round-track{display:flex;margin-bottom:23px}
+.round-track{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px 0;margin-bottom:23px}
 .round-stop{display:flex;align-items:center;gap:9px;flex:1;border-bottom:2px solid var(--line);padding:0 10px 11px;color:#adccbb;font-size:11px}
 .round-stop span{font-size:10px;font-variant-numeric:tabular-nums;border:1px solid #497969;border-radius:4px;padding:4px 5px}
 .round-stop b{font-weight:600}

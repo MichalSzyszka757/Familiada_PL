@@ -36,18 +36,18 @@ function render(next) {
     card.append(element("span", "", name), element("strong", "", state.scores[i]));
     return card;
   }));
-  $("round-track").replaceChildren(...Array.from({length: 5}, (_, i) => {
+  $("round-track").replaceChildren(...Array.from({length: state.round_count}, (_, i) => {
     const current = i === state.round_number - 1 && !state.is_tiebreak;
     const item = element("div", `round-stop${current ? " current" : ""}${i < state.round_number - 1 || state.is_tiebreak ? " done" : ""}`);
-    item.append(element("span", "", `0${i + 1}`), element("b", "", `Round ${i + 1}${i === 4 ? " · ×2" : ""}`));
+    item.append(element("span", "", String(i + 1).padStart(2, "0")), element("b", "", `Round ${i + 1}${i === state.round_count - 1 ? " · ×2" : ""}`));
     return item;
   }));
   $("team-form").hidden = phase !== "ready" || state.round_number !== 1;
   if (!namesDirty) state.teams.forEach((name, i) => { $(`name-${i}`).value = name; });
-  $("host-round-label").textContent = state.is_tiebreak ? "TIEBREAK · NO SCORE CHANGE" : `ROUND 0${state.round_number} / 05`;
+  $("host-round-label").textContent = state.is_tiebreak ? "TIEBREAK · NO SCORE CHANGE" : `ROUND ${String(state.round_number).padStart(2, "0")} / ${String(state.round_count).padStart(2, "0")}`;
   $("host-question").textContent = h.question;
   $("host-pot").textContent = state.pot;
-  const multiplier = state.is_tiebreak ? 1 : state.round_number === 5 ? 2 : 1;
+  const multiplier = state.is_tiebreak ? 1 : state.round_number === state.round_count ? 2 : 1;
   $("host-multiplier").textContent = `×${multiplier}`;
   $("host-multiplier").classList.toggle("double", multiplier === 2);
   $("phase-chip").textContent = {ready: "READY", faceoff: "FACE-OFF", play: "TEAM PLAY", steal: "STEAL", resolved: "AWARDED", finished: "FINISHED"}[phase];
@@ -87,9 +87,9 @@ function render(next) {
     controls.push(actionButton("Steal failed", "steal_fail", {}, "secondary", h.steal_answer !== null));
   } else if (phase === "resolved") {
     instruction = state.is_tiebreak ? "The deciding face-off is complete. End the game to celebrate the winning crew." : `${state.awarded} points awarded. You can reveal remaining answers for fun; the bank and scores stay fixed.`;
-    if (state.round_number < 5) controls.push(actionButton("Next round →", "next_round"));
+    if (state.round_number < state.round_count) controls.push(actionButton("Next round →", "next_round"));
     if (h.can_tiebreak) controls.push(actionButton("Start tiebreak →", "start_tiebreak"));
-    if (state.round_number === 5) controls.push(actionButton(h.can_tiebreak ? "End as a draw" : "End game →", "end_game", {}, h.can_tiebreak ? "secondary" : "primary"));
+    if (state.round_number === state.round_count) controls.push(actionButton(h.can_tiebreak ? "End as a draw" : "End game →", "end_game", {}, h.can_tiebreak ? "secondary" : "primary"));
   } else {
     instruction = "Game complete. Reveal any remaining answers, undo the last action, or reset for a new game.";
   }

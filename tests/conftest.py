@@ -9,13 +9,14 @@ from game import Game, load_questions
 
 @pytest.fixture
 def questions():
-    return load_questions(ROOT / "questions/friday.json")
+    return load_questions(ROOT / "questions/main_questions.json")
 
 
 @pytest.fixture
 def small_questions(questions):
     """The scoring example from the brief, with three answers per round."""
     data = copy.deepcopy(questions)
+    data["rounds"] = data["rounds"][:4] + data["rounds"][-1:]
     for r in data["rounds"]:
         r["answers"] = [
             {"text": "First", "points": 12, "note": "A private host note"},
