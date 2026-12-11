@@ -380,7 +380,9 @@ class Game:
                         if isinstance(insertions, int):
                             insertions = [insertions]
                         removals = migration.get("remove_at", [])
-                        remaining_round_count = len(self.questions["rounds"]) - len(insertions) + len(removals)
+                        post_operations = migration.get("post_operations", [])
+                        post_insertions = sum(op["action"] == "insert" for op in post_operations)
+                        remaining_round_count = len(self.questions["rounds"]) - len(insertions) + len(removals) - post_insertions
                         for insertion in insertions:
                             remaining_round_count += 1
                             for state in [saved["state"], *saved["history"]]:
@@ -431,8 +433,21 @@ class Game:
                                 previous = saved["state"]
                                 saved["state"] = self._new_state()
                                 saved["state"].update(teams=previous["teams"], scores=previous["scores"],
-                                                      round_index=len(self.questions["rounds"]) - 1,
+                                                      round_index=remaining_round_count - 1,
                                                       is_tiebreak=True, phase="faceoff")
+                        for operation in post_operations:
+                            if operation["action"] != "insert":
+                                raise ValueError("unsupported migration operation")
+                            for state in [saved["state"], *saved["history"]]:
+                                if state["round_index"] >= operation["index"]:
+                                    state["round_index"] += 1
+                        if migration.get("reprice_open_pots"):
+                            for state in [saved["state"], *saved["history"]]:
+                                if state["is_tiebreak"]:
+                                    state["pot"] = 0
+                                elif state["phase"] in ("faceoff", "play", "steal"):
+                                    answers = self.questions["rounds"][state["round_index"]]["answers"]
+                                    state["pot"] = sum(answers[i]["points"] for i in state["revealed"])
                         saved["questions_fingerprint"] = self.fingerprint
                         saved["revision"] += 1
                         migrated = True

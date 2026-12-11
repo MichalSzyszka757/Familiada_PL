@@ -1,6 +1,6 @@
 # Familiada: Poland Edition
 
-Lokalna gra dla dwóch drużyn na integrację Surge Twente: dwanaście rund, finał ×2
+Lokalna gra dla dwóch drużyn na integrację Surge Twente: trzynaście rund, finał ×2
 i opcjonalny pojedynek na remis. Interfejs i pytania są po angielsku. Python,
 Flask, HTML/CSS i niewielki JavaScript; bez Node.js, kont i usług zewnętrznych.
 Po instalacji gra działa bez internetu. Wymagany **Python 3.10+**.
@@ -48,11 +48,11 @@ Nie trzeba podłączać laptopa do internetu ani projektora do serwera przez sie
 Oba okna pytają lokalny serwer co około 400 ms. Po utracie połączenia pokazują
 komunikat i próbują połączyć się ponownie. Po restarcie serwera odśwież `/host`.
 
-## Prowadzenie gry (60–65 minut)
+## Prowadzenie gry (65–70 minut)
 
 - **2 min:** wprowadzenie, nazwy drużyn i zasady. Przykładowy zestaw ma wyraźne
   oznaczenie **DEMO POINTS**. To wymyślone punkty, nie wyniki przeprowadzonej ankiety.
-- **Rundy 1–11, po około 4 min:** kliknij **Start round**. Po jednej osobie z każdej
+- **Rundy 1–12, po około 4 min:** kliknij **Start round**. Po jednej osobie z każdej
   drużyny podchodzi na pojedynek. Sygnał to dzwonek lub uderzenie w stół.
   Odsłoń trafione odpowiedzi, potem wskaż drużynę przyciskami **… starts**.
   W pojedynku nie ma pudeł. Odpowiedzi z pojedynku wchodzą do puli.
@@ -63,9 +63,9 @@ komunikat i próbują połączyć się ponownie. Po restarcie serwera odśwież 
 - Jeśli drużyna odkryje całą tablicę, kliknij **Confirm team win**.
   Punkty trafiają na konto dopiero po zatwierdzeniu, tylko raz. Pozostałe
   odpowiedzi możesz później odkryć dla zabawy — nie zmienią puli ani wyniku.
-- **Runda 12, około 5 min:** ×2 stosuje się raz do całej puli. Przykład:
+- **Runda 13, około 5 min:** ×2 stosuje się raz do całej puli. Przykład:
   12 + 7 + udane przejęcie za 5 → (12 + 7 + 5) × 2 = **48** dla przejmujących.
-- **2 min na zakończenie:** po dwunastej rundzie **End game**. Przy remisie wybierz
+- **2 min na zakończenie:** po trzynastej rundzie **End game**. Przy remisie wybierz
   **Start tiebreak** albo zakończ remisem. W dogrywce odsłoń odpowiedzi obu graczy
   i ręcznie wskaż zwycięzcę według wyżej punktowanej odpowiedzi. Dogrywka nie
   zmienia sum punktów. Równe odpowiedzi? Przeprowadź kolejną próbę na żywo.
@@ -158,14 +158,14 @@ Linux:
 - `game.py`: reguły, walidacja zestawu, publiczny widok, cofanie i zapis.
 - `app.py`: lokalny serwer Flask i walidacja żądań.
 - `templates/`, `static/`: dwa widoki w zieleni Surge Twente, odpytywanie serwera i lokalna grafika Royalistiq (PNG).
-- `questions/main_questions.json`: dwanaście polskich rund i pytanie na remis, z notatkami.
+- `questions/main_questions.json`: trzynaście polskich rund i pytanie na remis, z notatkami.
 - `migrations/save-migrations.json`: zgodność ze starszymi zapisami gry; nie jest zestawem pytań.
 - `tests/`: punktacja, przejęcia, podwójne kliknięcia, dogrywka, zapis, API i prywatność.
 
 Testy klienta Flask sprawdzają oba widoki i całą grę, także restart i cofanie.
 Nie zastępują próby z rzeczywistym projektorem, dzwonkiem i ekranem rozszerzonym.
 
-Weryfikacja: **76 testów zakończone powodzeniem**, w tym dwanaście rund,
+Weryfikacja: **83 testy zakończone powodzeniem**, w tym trzynaście rund,
 dogrywka oraz wznowienie wcześniejszych zapisów. Pierwotna gra i dodatkowe
 rundy były sprawdzane w Edge przy 1280×720 z panelem i tablicą otwartymi
 jednocześnie. Fizycznego projektora nie sprawdzano.
@@ -196,9 +196,12 @@ do tej próby i nie jest potrzebny podczas imprezy.
 8. Name a well-known vodka brand in Poland. (×1)
 9. Name a topic that might come up at a Polish Christmas Eve dinner. (×1)
 10. Name a Polish Christmas tradition. (×1)
-11. Name something Polish people eat on their way home from a night out. (×1)
-12. Name something you’d find on the table at a Polish wedding. (×2)
+11. Name a Polish swear word or phrase. (×1)
+12. Name something Polish people eat on their way home from a night out. (×1)
+13. Name something you’d find on the table at a Polish wedding. (×2)
 
 Dogrywka: Name something a Polish person living in the Netherlands might bring back from a trip to Poland.
 
-Punkty są demonstracyjne. Morze jest rundą 6 (×1), typowy polski dom rundą 7, a marki wódki rundą 8. Wesele pozostaje finałem w rundzie 12 (×2). Zgodne starsze zapisy zachowują punktację i dopasowują indeksy rund oraz historii cofania do nowej kolejności. Kopia zapisu sprzed aktualizacji trafia do `.before-question-update.bak`. Aby rozpocząć od nowa, wybierz Reset game.
+Punkty są demonstracyjne. Runda 11 o przekleństwach znajduje się bezpośrednio przed rundą 12 o jedzeniu po imprezie. Wesele pozostaje finałem w rundzie 13 (×2). Zgodne starsze zapisy zachowują punktację i dopasowują indeksy rund oraz historii cofania do nowej kolejności. Kopia zapisu sprzed aktualizacji trafia do `.before-question-update.bak`. Aby rozpocząć od nowa, wybierz Reset game.
+
+W każdym pytaniu i dogrywce odpowiedzi mają kolejno 30, 25, 20, 15 i 10 punktów. Finał zachowuje ×2. Aktualizacja starszego zapisu przelicza pulę niezatwierdzonej rundy według nowych wartości, zachowuje przyznane już wyniki drużyn oraz historię cofania.

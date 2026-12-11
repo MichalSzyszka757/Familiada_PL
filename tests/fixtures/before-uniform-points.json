@@ -1,0 +1,425 @@
+{
+  "title": "Familiada: Poland Edition",
+  "demo": true,
+  "rounds": [
+    {
+      "question": "Name a Polish food you’d serve to someone visiting Poland for the first time.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Schabowy",
+          "points": 35,
+          "note": "Breaded pork cutlet, similar to schnitzel. Accept pork schnitzel."
+        },
+        {
+          "text": "Gołąbki",
+          "points": 24,
+          "note": "Cabbage leaves stuffed with rice and meat. Accept cabbage rolls."
+        },
+        {
+          "text": "Bigos",
+          "points": 18,
+          "note": "A hearty cabbage and meat stew. Accept hunter’s stew."
+        },
+        {
+          "text": "Barszcz",
+          "points": 13,
+          "note": "Beetroot soup. Accept borscht, barszcz or beetroot soup."
+        },
+        {
+          "text": "Pierogi",
+          "points": 10,
+          "note": "Polish dumplings. Accept dumplings."
+        }
+      ]
+    },
+    {
+      "question": "Name something you might find in a Polish grandma’s house.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Jars of homemade jams in the cellar",
+          "points": 31,
+          "note": "Homemade preserves stored in jars in the basement. Accept jars of pickles, jam or other homemade preserves."
+        },
+        {
+          "text": "Sewing supplies in a biscuit tin",
+          "points": 25,
+          "note": "Accept needles and thread in a cookie tin, or a sewing kit in a biscuit tin."
+        },
+        {
+          "text": "Herbs in an ice cream box",
+          "points": 19,
+          "note": "Accept frozen dill or herbs stored in an old ice cream container."
+        },
+        {
+          "text": "Fresh apple cake",
+          "points": 15,
+          "note": "Szarlotka. Accept apple cake or apple pie."
+        },
+        {
+          "text": "A calendar with photos of the grandchildren",
+          "points": 10,
+          "note": "Accept a calendar featuring grandchildren or family photos."
+        }
+      ]
+    },
+    {
+      "question": "Name a famous Polish sportsperson.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Mariusz Pudzianowski",
+          "points": 35,
+          "note": "Strongman and MMA fighter. Accept Pudzian or Pudzianowski."
+        },
+        {
+          "text": "Robert Lewandowski",
+          "points": 25,
+          "note": "Football player. Accept Lewandowski or Lewy."
+        },
+        {
+          "text": "Iga Świątek",
+          "points": 20,
+          "note": "Tennis player. Accept Iga or Swiatek."
+        },
+        {
+          "text": "Adam Małysz",
+          "points": 12,
+          "note": "Ski jumper. Accept Malysz."
+        },
+        {
+          "text": "Robert Kubica",
+          "points": 8,
+          "note": "Racing driver. Accept Kubica."
+        }
+      ]
+    },
+    {
+      "question": "Name a Polish city that people often make fun of.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Zakopane",
+          "points": 35
+        },
+        {
+          "text": "Łódź",
+          "points": 25,
+          "note": "Accept Lodz; pronunciation does not matter."
+        },
+        {
+          "text": "Białystok",
+          "points": 18,
+          "note": "Accept Bialystok."
+        },
+        {
+          "text": "Rzeszów",
+          "points": 12,
+          "note": "Accept Rzeszow."
+        },
+        {
+          "text": "Warszawa",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "question": "Name a well-known shop or supermarket chain in Poland.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Żabka",
+          "points": 35,
+          "note": "Convenience stores. Accept Zabka."
+        },
+        {
+          "text": "Biedronka",
+          "points": 30,
+          "note": "Supermarket chain; the name means ladybird."
+        },
+        {
+          "text": "Dino",
+          "points": 18
+        },
+        {
+          "text": "Społem",
+          "points": 10
+        },
+        {
+          "text": "Lidl",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "question": "Name something you would commonly see at the Polish seaside.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Beach windbreaks",
+          "points": 30,
+          "note": "Parawany. Accept windbreaks, beach screens or fenced-off patches of sand."
+        },
+        {
+          "text": "A man selling corn on the cob",
+          "points": 25,
+          "note": "A beach vendor selling hot sweetcorn. Accept the corn seller or corn on the cob."
+        },
+        {
+          "text": "Winter swimming - Morsowanie",
+          "points": 20,
+          "note": "Morsowanie: swimming in cold water. Accept cold-water swimming or ice swimming."
+        },
+        {
+          "text": "Seagulls",
+          "points": 15,
+          "note": "Mewy. Accept gulls."
+        },
+        {
+          "text": "Waffles",
+          "points": 10,
+          "note": "Gofry. Accept waffles with whipped cream or fruit."
+        }
+      ]
+    },
+    {
+      "question": "Name something you might find in a typical Polish home.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "A bin under the sink",
+          "points": 30,
+          "note": "Kosz na śmieci pod zlewem. Accept a rubbish bin or trash can under the kitchen sink."
+        },
+        {
+          "text": "A front door without a window",
+          "points": 25,
+          "note": "Drzwi wejściowe bez okna. Accept a solid front door or a front door with no glass."
+        },
+        {
+          "text": "Guest slippers",
+          "points": 20,
+          "note": "Kapcie dla gości. Accept slippers or house shoes."
+        },
+        {
+          "text": "A bag full of plastic bags",
+          "points": 15,
+          "note": "Reklamówka pełna reklamówek. Accept a collection of shopping bags."
+        },
+        {
+          "text": "Meblościanka",
+          "points": 10,
+          "note": "A wall unit combining shelves, cupboards and display cabinets. Accept wall unit or a description."
+        }
+      ]
+    },
+    {
+      "question": "Name a well-known vodka brand in Poland.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Soplica",
+          "points": 30
+        },
+        {
+          "text": "Żołądkowa",
+          "points": 25,
+          "note": "Accept Zoladkowa or Zoladkowa Gorzka."
+        },
+        {
+          "text": "Bols",
+          "points": 20
+        },
+        {
+          "text": "Żubrówka",
+          "points": 15,
+          "note": "Accept Zubrowka or bison grass vodka."
+        },
+        {
+          "text": "Finlandia",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "question": "Name a topic that might come up at a Polish Christmas Eve dinner.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Politics",
+          "points": 30
+        },
+        {
+          "text": "Gay people",
+          "points": 25
+        },
+        {
+          "text": "Immigrants",
+          "points": 20
+        },
+        {
+          "text": "Ukraine",
+          "points": 15
+        },
+        {
+          "text": "The neighbour's new car (that bastard probably stole the money)",
+          "points": 10,
+          "note": "Accept gossip about a neighbour showing off a new car or suspicion about how they paid for it."
+        }
+      ]
+    },
+    {
+      "question": "Name a Polish Christmas tradition.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Sharing the Christmas wafer",
+          "points": 30,
+          "note": "Dzielenie się opłatkiem: sharing a thin wafer while exchanging wishes. Accept oplatek or sharing a wafer."
+        },
+        {
+          "text": "Keeping a carp in the bathtub",
+          "points": 25,
+          "note": "Karp w wannie. Accept a fish or carp in the bath."
+        },
+        {
+          "text": "Hay under the tablecloth",
+          "points": 20,
+          "note": "Sianko pod obrusem. Accept hay or straw under the tablecloth."
+        },
+        {
+          "text": "Carolling at the neighbours’ houses",
+          "points": 15,
+          "note": "Kolędowanie u sąsiadów. Accept singing carols or visiting neighbours to sing."
+        },
+        {
+          "text": "Midnight Mass",
+          "points": 10,
+          "note": "Pasterka: Christmas midnight Mass. Accept Pasterka or Christmas Eve Mass."
+        }
+      ]
+    },
+    {
+      "question": "Name a Polish swear word or phrase.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Chuj",
+          "points": 30,
+          "note": "Vulgar swear word. Accept an approximate pronunciation."
+        },
+        {
+          "text": "Ja pierdolę",
+          "points": 25,
+          "note": "An expression of surprise or frustration. Accept ja pierdole."
+        },
+        {
+          "text": "Cholera",
+          "points": 20,
+          "note": "An expression similar to damn. Accept cholera."
+        },
+        {
+          "text": "Kurwa mać",
+          "points": 15,
+          "note": "Vulgar expression of frustration. Accept kurwa mac."
+        },
+        {
+          "text": "Kurwa",
+          "points": 10,
+          "note": "A common Polish swear word. Accept an approximate pronunciation."
+        }
+      ]
+    },
+    {
+      "question": "Name something Polish people eat on their way home from a night out.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Zapiekanka",
+          "points": 30,
+          "note": "A toasted open baguette with toppings. Accept a description or Polish baguette pizza."
+        },
+        {
+          "text": "Hot dog from Żabka",
+          "points": 25,
+          "note": "Accept Zabka hot dog or a convenience-store hot dog."
+        },
+        {
+          "text": "Kebab",
+          "points": 20,
+          "note": "Accept doner or doner kebab."
+        },
+        {
+          "text": "KFC / McDonald’s",
+          "points": 15,
+          "note": "Accept either KFC or McDonald’s, fried chicken or McDonald’s burgers."
+        },
+        {
+          "text": "Food truck burger",
+          "points": 10,
+          "note": "Accept a burger from a food truck or street-food burger."
+        }
+      ]
+    },
+    {
+      "question": "Name something you’d find on the table at a Polish wedding.",
+      "multiplier": 2,
+      "answers": [
+        {
+          "text": "Chicken soup",
+          "points": 30,
+          "note": "Rosół: clear broth, usually served with noodles. Accept broth or rosół."
+        },
+        {
+          "text": "Pickles",
+          "points": 25,
+          "note": "Accept pickled cucumbers, ogórki or other pickled vegetables."
+        },
+        {
+          "text": "Moonshine",
+          "points": 20,
+          "note": ""
+        },
+        {
+          "text": "Popitka / Mixers / Soft Drinks to drink with Vodka",
+          "points": 15,
+          "note": "Popitka: juice, cola or another soft drink served alongside spirits. Accept mixers or juice."
+        },
+        {
+          "text": "Vodka",
+          "points": 10,
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tiebreak": {
+    "question": "Name something a Polish person living in the Netherlands might bring back from a trip to Poland.",
+    "multiplier": 1,
+    "answers": [
+      {
+        "text": "Krówki",
+        "points": 32,
+        "note": "Polish milk fudge candies. Accept fudge or milk toffees."
+      },
+      {
+        "text": "Sausage",
+        "points": 25,
+        "note": "Accept kiełbasa or kabanosy."
+      },
+      {
+        "text": "Vodka",
+        "points": 19
+      },
+      {
+        "text": "Pickles",
+        "points": 14
+      },
+      {
+        "text": "Shop's brand socks",
+        "points": 10
+      }
+    ]
+  }
+}

@@ -8,22 +8,22 @@
       "answers": [
         {
           "text": "Schabowy",
-          "points": 35,
+          "points": 30,
           "note": "Breaded pork cutlet, similar to schnitzel. Accept pork schnitzel."
         },
         {
           "text": "Gołąbki",
-          "points": 24,
+          "points": 25,
           "note": "Cabbage leaves stuffed with rice and meat. Accept cabbage rolls."
         },
         {
           "text": "Bigos",
-          "points": 18,
+          "points": 20,
           "note": "A hearty cabbage and meat stew. Accept hunter’s stew."
         },
         {
           "text": "Barszcz",
-          "points": 13,
+          "points": 15,
           "note": "Beetroot soup. Accept borscht, barszcz or beetroot soup."
         },
         {
@@ -39,7 +39,7 @@
       "answers": [
         {
           "text": "Jars of homemade jams in the cellar",
-          "points": 31,
+          "points": 30,
           "note": "Homemade preserves stored in jars in the basement. Accept jars of pickles, jam or other homemade preserves."
         },
         {
@@ -49,7 +49,7 @@
         },
         {
           "text": "Herbs in an ice cream box",
-          "points": 19,
+          "points": 20,
           "note": "Accept frozen dill or herbs stored in an old ice cream container."
         },
         {
@@ -70,7 +70,7 @@
       "answers": [
         {
           "text": "Mariusz Pudzianowski",
-          "points": 35,
+          "points": 30,
           "note": "Strongman and MMA fighter. Accept Pudzian or Pudzianowski."
         },
         {
@@ -85,12 +85,12 @@
         },
         {
           "text": "Adam Małysz",
-          "points": 12,
+          "points": 15,
           "note": "Ski jumper. Accept Malysz."
         },
         {
           "text": "Robert Kubica",
-          "points": 8,
+          "points": 10,
           "note": "Racing driver. Accept Kubica."
         }
       ]
@@ -101,7 +101,7 @@
       "answers": [
         {
           "text": "Zakopane",
-          "points": 35
+          "points": 30
         },
         {
           "text": "Łódź",
@@ -110,12 +110,12 @@
         },
         {
           "text": "Białystok",
-          "points": 18,
+          "points": 20,
           "note": "Accept Bialystok."
         },
         {
           "text": "Rzeszów",
-          "points": 12,
+          "points": 15,
           "note": "Accept Rzeszow."
         },
         {
@@ -130,25 +130,25 @@
       "answers": [
         {
           "text": "Żabka",
-          "points": 35,
+          "points": 30,
           "note": "Convenience stores. Accept Zabka."
         },
         {
           "text": "Biedronka",
-          "points": 30,
+          "points": 25,
           "note": "Supermarket chain; the name means ladybird."
         },
         {
           "text": "Dino",
-          "points": 18
+          "points": 20
         },
         {
           "text": "Społem",
-          "points": 10
+          "points": 15
         },
         {
           "text": "Lidl",
-          "points": 7
+          "points": 10
         }
       ]
     },
@@ -301,6 +301,37 @@
       ]
     },
     {
+      "question": "Name a Polish swear word or phrase.",
+      "multiplier": 1,
+      "answers": [
+        {
+          "text": "Chuj",
+          "points": 30,
+          "note": "Vulgar swear word. Accept an approximate pronunciation."
+        },
+        {
+          "text": "Ja pierdolę",
+          "points": 25,
+          "note": "An expression of surprise or frustration. Accept ja pierdole."
+        },
+        {
+          "text": "Cholera",
+          "points": 20,
+          "note": "An expression similar to damn. Accept cholera."
+        },
+        {
+          "text": "Kurwa mać",
+          "points": 15,
+          "note": "Vulgar expression of frustration. Accept kurwa mac."
+        },
+        {
+          "text": "Kurwa",
+          "points": 10,
+          "note": "A common Polish swear word. Accept an approximate pronunciation."
+        }
+      ]
+    },
+    {
       "question": "Name something Polish people eat on their way home from a night out.",
       "multiplier": 1,
       "answers": [
@@ -369,7 +400,7 @@
     "answers": [
       {
         "text": "Krówki",
-        "points": 32,
+        "points": 30,
         "note": "Polish milk fudge candies. Accept fudge or milk toffees."
       },
       {
@@ -379,11 +410,11 @@
       },
       {
         "text": "Vodka",
-        "points": 19
+        "points": 20
       },
       {
         "text": "Pickles",
-        "points": 14
+        "points": 15
       },
       {
         "text": "Shop's brand socks",

@@ -8,20 +8,20 @@ from conftest import begin, clear_round
 from game import Game, GameError
 
 
-def test_twelve_round_deck_keeps_double_points_for_last_round(questions):
+def test_thirteen_round_deck_keeps_double_points_for_last_round(questions):
     game = Game(questions)
-    assert game.public_view()["round_count"] == 12
+    assert game.public_view()["round_count"] == 13
     assert "sportsperson" in questions["rounds"][2]["question"]
-    assert [r["multiplier"] for r in questions["rounds"]] == [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
-    for index in range(12):
+    assert [r["multiplier"] for r in questions["rounds"]] == [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+    for index in range(13):
         assert game.public_view()["question"] is None
         clear_round(game)
-        if index < 11:
+        if index < 12:
             with pytest.raises(GameError):
                 game.act("end_game")
             game.act("next_round")
     game.act("end_game")
-    assert game.state["scores"] == [1300, 0]
+    assert game.state["scores"] == [1400, 0]
 
 
 @pytest.mark.parametrize("old_count", [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])
@@ -46,7 +46,7 @@ def test_existing_save_and_undo_migrate(questions, tmp_path, old_count):
     resumed = Game(questions, path)
     assert resumed.state["round_index"] == 0
     assert resumed.state["scores"] == before["scores"]
-    assert resumed.state["pot"] == before["pot"]
+    assert resumed.state["pot"] == sum(resumed.current_round()["answers"][i]["points"] for i in resumed.state["revealed"])
     assert resumed.state["revealed"] == before["revealed"]
     assert "Polish food" in resumed.current_round()["question"]
     resumed.act("undo")
@@ -56,7 +56,7 @@ def test_existing_save_and_undo_migrate(questions, tmp_path, old_count):
     assert Game(questions, path).state == resumed.state
 
 
-@pytest.mark.parametrize("old_index,new_index", [(7, 11), (11, 5)])
+@pytest.mark.parametrize("old_index,new_index", [(7, 12), (11, 5)])
 def test_swapped_round_save_and_undo_follow_the_question(questions, tmp_path, old_index, new_index):
     archived = Path(__file__).parent / "fixtures/before-wedding-seaside-swap.json"
     old_questions = json.loads(archived.read_text(encoding="utf-8"))
@@ -96,7 +96,7 @@ def test_swapping_regular_rounds_does_not_move_tiebreak(questions, tmp_path):
     old.act("reveal", {"answer": 0})
     resumed = Game(questions, path)
     assert resumed.state["is_tiebreak"]
-    assert resumed.state["round_index"] == 11
+    assert resumed.state["round_index"] == 12
     assert resumed.state["revealed"] == [0]
     assert resumed.current_round() == questions["tiebreak"]
 
@@ -149,22 +149,22 @@ def test_tiebreak_save_survives_deleted_final_round(questions, tmp_path, resolve
         old.act("tiebreak_winner", {"team": 1})
     resumed = Game(questions, path)
     assert resumed.state["is_tiebreak"]
-    assert resumed.state["round_index"] == 11
+    assert resumed.state["round_index"] == 12
     assert resumed.state["phase"] == "faceoff"
     assert resumed.state["scores"] == [0, 0]
     assert resumed.state["revealed"] == []
     assert Game(questions, path).state == resumed.state
 
 
-def test_tiebreak_available_only_after_twelfth_round(questions):
+def test_tiebreak_available_only_after_thirteenth_round(questions):
     game = Game(questions)
-    for index in range(12):
+    for index in range(13):
         begin(game)
         for _ in range(3):
             game.act("strike")
         game.act("steal_fail")
-        assert game.host_view()["host"]["can_tiebreak"] == (index == 11)
-        if index < 11:
+        assert game.host_view()["host"]["can_tiebreak"] == (index == 12)
+        if index < 12:
             game.act("next_round")
     game.act("start_tiebreak")
     game.act("reveal", {"answer": 0})
@@ -223,9 +223,9 @@ def test_grandma_answer_update_preserves_current_round_and_undo(questions, tmp_p
     old.act("reveal", {"answer": 0})
     before = copy.deepcopy(old.state)
     resumed = Game(questions, path)
-    assert resumed.state == before
+    assert resumed.state == {**before, "pot": 30}
     assert resumed.public_view()["answers"][0]["text"] == questions["rounds"][1]["answers"][0]["text"]
-    assert resumed.public_view()["pot"] == 31
+    assert resumed.public_view()["pot"] == 30
     resumed.act("undo")
     assert resumed.state["revealed"] == []
     assert resumed.state["pot"] == 0

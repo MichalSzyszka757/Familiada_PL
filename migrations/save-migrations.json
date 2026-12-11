@@ -1,5 +1,1837 @@
 [
   {
+    "from": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "insert_at": [],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "ab6cac128b228f96d456bc01e9f5fb757f702fa35c346a8894a6d82f1c0ca217",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "insert_at": [],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "9bce87acff05fd61ec13273b6b3f08320dd6ee5f52c940602a90bb727d3db3f7",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "insert_at": [],
+    "move_rounds": [
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "438a0978b50213e170dcb8efd3ab5f4928338b24daa04b915f5d8c0cd907ef94",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "insert_at": [],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "785834f614e9ea2cc1dbe7fbb1be854dea1275efe17b5e07e63ffb7f0569c489",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "insert_at": [],
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "e58651e63121374e2c4c5d847875cb8dbf774612d42a5522f7ace5988c5c9882",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "insert_at": [],
+    "remove_at": [
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "74e04912ea805f6c69553ccbc320db84239483fd42aa31ddd5dfff238c4a597d",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [],
+    "remove_at": [
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "b5b1e49dcf29fed63948da9f78361051aba2bfe018734ff8b46f0ce3c1a77965",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "insert_at": [],
+    "remove_at": [
+      13,
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "07ef76325c267c2dcb5e686eed144fcfcffad22cc9916fe5dd1ca123328e4c52",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "remove_at": [
+      13,
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "2c9288e61113adf1a1276d3c5b107e7c1123c39445d01b3d76ddce95904b8501",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "remove_at": [
+      13,
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "91b26f51fe41b860431ecf55e238efc6431eb1ea1d84a529ec20ea33bce5a647",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "0dc1d11e8f9ac6237c25191c24869fa4968c48c316db2987399e96683794a22c",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": 13,
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "c25d29d4da5b6880e9e0f4591d4a3f2d11227b48e83d4471ed7f25490888920d",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "c6f1627ac591b1136d7e594c32e4aee5e0ce812afe0a603c2a8376b8ea1eb776",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "e8a9b306018fdb4bf7eec1bb4bd2534a5ebf7438966af69413a56016c76b077c",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "95ecbab8919e7882bfc061c8978fd983bd29c730a613627eb8caaf648c4fc931",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "f9c034a84a35f8772236076712ae212b947c7d3cb2455f6b1692ed8b9f944c9c",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "d795d7a37ca54f511f63f1267d62414fe2d2b4b713f8b1b98a75eba8f6bbc9a6",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "cce45a25b5ea6651d427fa56f1fe97508759d5693829b83fd97f99ab34c7431a",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "e87def5a5131bb32fb19e6c679c04b1c8b117e1d5caef711bda553e3422b6a0a",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "97d3ee65b977f264a5230a9fedf1cabe78b3e803a514c2c18f34616a2f0924fa",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "ced59d513f92a8177f3dd0178a29e5dbbb1117b82c3bf9898a47629726ce2605",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "9968cc23db1e7c73af24dceb1c68022eca6efb5fd856a097a19267df8a67626a",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "insert_at": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "29ad0b64bd3685ebebe942bccf79875b213483e8180bf886212b9b6ff313dfab",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "insert_at": [],
+    "remove_at": [
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "96668ebe8cfaf468a051dac8ae48784e59a310c6ae681d4888afc4725af19b08",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "insert_at": [],
+    "remove_at": [
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "05239d3211eb9d05cd40952cf160313f03a98d4cfe909e078774a1d8d02e0ba9",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "insert_at": [],
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "c73b7b96d8c040c7bfce6f1071eb7a7f516afb31e4da1a89100f9ee80201c237",
+    "to": "129c637fc71bc9ee9c106288187ccac8d8a74b94f2fb1fdeee492950f3613cb6",
+    "to_scoring": "cd406f9c52f33f85753d8e2e59fe524e0a4e9197a1459180364174e2a920b163",
+    "insert_at": [],
+    "to_layout": "4f80e978ab8a7ba22e59be76923645c8090d0caf2cc1727d58deb7deafb85617",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ],
+    "reprice_open_pots": true
+  },
+  {
+    "from": "ab6cac128b228f96d456bc01e9f5fb757f702fa35c346a8894a6d82f1c0ca217",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "insert_at": [],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "9bce87acff05fd61ec13273b6b3f08320dd6ee5f52c940602a90bb727d3db3f7",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "insert_at": [],
+    "move_rounds": [
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "438a0978b50213e170dcb8efd3ab5f4928338b24daa04b915f5d8c0cd907ef94",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "insert_at": [],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "785834f614e9ea2cc1dbe7fbb1be854dea1275efe17b5e07e63ffb7f0569c489",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "insert_at": [],
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "e58651e63121374e2c4c5d847875cb8dbf774612d42a5522f7ace5988c5c9882",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "insert_at": [],
+    "remove_at": [
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "74e04912ea805f6c69553ccbc320db84239483fd42aa31ddd5dfff238c4a597d",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [],
+    "remove_at": [
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "b5b1e49dcf29fed63948da9f78361051aba2bfe018734ff8b46f0ce3c1a77965",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "insert_at": [],
+    "remove_at": [
+      13,
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "07ef76325c267c2dcb5e686eed144fcfcffad22cc9916fe5dd1ca123328e4c52",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "remove_at": [
+      13,
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "2c9288e61113adf1a1276d3c5b107e7c1123c39445d01b3d76ddce95904b8501",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "remove_at": [
+      13,
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "91b26f51fe41b860431ecf55e238efc6431eb1ea1d84a529ec20ea33bce5a647",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "0dc1d11e8f9ac6237c25191c24869fa4968c48c316db2987399e96683794a22c",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": 13,
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "c25d29d4da5b6880e9e0f4591d4a3f2d11227b48e83d4471ed7f25490888920d",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "c6f1627ac591b1136d7e594c32e4aee5e0ce812afe0a603c2a8376b8ea1eb776",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "e8a9b306018fdb4bf7eec1bb4bd2534a5ebf7438966af69413a56016c76b077c",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "95ecbab8919e7882bfc061c8978fd983bd29c730a613627eb8caaf648c4fc931",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "f9c034a84a35f8772236076712ae212b947c7d3cb2455f6b1692ed8b9f944c9c",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "d795d7a37ca54f511f63f1267d62414fe2d2b4b713f8b1b98a75eba8f6bbc9a6",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "cce45a25b5ea6651d427fa56f1fe97508759d5693829b83fd97f99ab34c7431a",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "e87def5a5131bb32fb19e6c679c04b1c8b117e1d5caef711bda553e3422b6a0a",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "97d3ee65b977f264a5230a9fedf1cabe78b3e803a514c2c18f34616a2f0924fa",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "ced59d513f92a8177f3dd0178a29e5dbbb1117b82c3bf9898a47629726ce2605",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "9968cc23db1e7c73af24dceb1c68022eca6efb5fd856a097a19267df8a67626a",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "insert_at": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_at": [
+      2,
+      13,
+      2
+    ],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "29ad0b64bd3685ebebe942bccf79875b213483e8180bf886212b9b6ff313dfab",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "insert_at": [],
+    "remove_at": [
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "96668ebe8cfaf468a051dac8ae48784e59a310c6ae681d4888afc4725af19b08",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "insert_at": [],
+    "remove_at": [
+      2
+    ],
+    "reset_tiebreak": true,
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "05239d3211eb9d05cd40952cf160313f03a98d4cfe909e078774a1d8d02e0ba9",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "insert_at": [],
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
+    "from": "c73b7b96d8c040c7bfce6f1071eb7a7f516afb31e4da1a89100f9ee80201c237",
+    "to": "7f317210963ee244b45da4ebf1b2c20f0bfd1c5dde84a2631b7fe905986d7863",
+    "to_scoring": "60fa9b132d1144ec08f282faa8f572f686ba31cce5bcf27641ab6c46b51d6331",
+    "insert_at": [],
+    "to_layout": "edf3e9258e6a48d2a448a5cf6477da479682e9b4d5f9332ef3245b85b10bc156",
+    "swap_rounds": [
+      [
+        7,
+        11
+      ]
+    ],
+    "move_rounds": [
+      [
+        7,
+        5
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "post_operations": [
+      {
+        "action": "insert",
+        "index": 10
+      }
+    ]
+  },
+  {
     "from": "9bce87acff05fd61ec13273b6b3f08320dd6ee5f52c940602a90bb727d3db3f7",
     "to": "ab6cac128b228f96d456bc01e9f5fb757f702fa35c346a8894a6d82f1c0ca217",
     "to_layout": "f5ddfbd35b227bac864e92be11ae46cddad8093bfb68ad1f36159d7265c7549a",
